@@ -1,0 +1,30 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Mening Portfolio saytim</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<center>
+
+<header>
+    <h1>My Portfolio</h1>
+
+    <nav>
+        <a href="{% url 'base' %}">Bosh sahifa</a>
+        <a href="{% url 'about' %}">Men haqimda</a>
+        <a href="{% url 'portfolio' %}">Portfolio</a>
+        <a href="{% url 'contact' %}">Aloqa</a>
+    </nav>
+</header>
+</center>
+
+{% block content %}
+{% endblock %}
+
+</body>
+</html>

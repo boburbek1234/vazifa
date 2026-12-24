@@ -1,0 +1,22 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<center>
+
+<section class="portfolio">
+    <h1>Mening loyihalarim</h1>
+
+    {% for item in portfolio %}
+        <div class="project">
+            <h2>{{ item.title }}</h2>
+            <p>{{ item.description }}</p>
+        </div>
+    {% empty %}
+        <p>Hozircha loyihalar mavjud emas.</p>
+    {% endfor %}
+
+</section>
+</center>
+
+{% endblock %}
